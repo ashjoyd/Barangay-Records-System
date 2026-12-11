@@ -1,0 +1,1287 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f2f6fb" />
+    <title>Barangay Records | Resident Registry</title>
+    <link rel="stylesheet" href="/styles.css" />
+    <script src="/script.js" defer></script>
+  </head>
+  <body>
+    <main id="authView" class="auth-layout">
+      <section class="auth-brand">
+        <a
+          class="brand brand-light"
+          href="/"
+          aria-label="Barangay Records home"
+        >
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" focusable="false">
+              <path d="M4 13 16 5l12 8H4Z"></path>
+              <path d="M7 14h18M8 25h16M6 28h20"></path>
+              <path d="M10 15v9m6-9v9m6-9v9"></path>
+            </svg>
+          </span>
+          <span>Barangay<span class="brand-muted">Records</span></span>
+        </a>
+        <div class="brand-message">
+          <div class="brand-message-copy">
+            <span class="eyebrow">COMMUNITY CARE STARTS HERE</span>
+            <h1>A clearer picture of the community you serve.</h1>
+            <p>
+              Keep resident details and emergency contacts organized in one
+              thoughtful, easy-to-use place.
+            </p>
+          </div>
+        </div>
+        <div class="brand-footer">A community recordkeeping workspace</div>
+      </section>
+      <section class="auth-panel">
+        <svg
+          class="auth-panel-art"
+          viewBox="0 0 760 420"
+          aria-hidden="true"
+          focusable="false"
+        >
+          <circle
+            class="auth-art-sun"
+            cx="628"
+            cy="82"
+            r="44"
+            fill="#f3dfa2"
+          ></circle>
+          <path
+            class="auth-art-cloud"
+            d="M66 144c0-15 12-27 27-27 5-15 19-25 35-25 18 0 33 12 37 29 13 1 23 11 23 23H66Z"
+            fill="#e9eef3"
+          ></path>
+          <path id="authArtWind" class="auth-art-wind" d=""></path>
+          <path
+            d="M0 284c103-48 200-47 293-11 110 43 198-50 303-47 58 2 116 22 164 51v143H0Z"
+            fill="#e4eaf0"
+          ></path>
+          <path
+            d="M0 325c118-45 225-19 329 15 133 44 257-40 431-23v103H0Z"
+            fill="#d8e0e9"
+          ></path>
+          <g
+            stroke="#8396a9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="5"
+          >
+            <path d="M113 299V225h108v86" fill="#f6edce"></path>
+            <path d="m99 229 68-53 68 53Z" fill="#d89477"></path>
+            <rect x="128" y="249" width="25" height="31" rx="3" fill="#dcecf0"></rect>
+            <rect x="180" y="249" width="25" height="31" rx="3" fill="#dcecf0"></rect>
+            <path d="M157 311v-43h27v43" fill="#9fb2c4"></path>
+
+            <path d="M294 323V190h178v133" fill="#f8f2d9"></path>
+            <path d="m271 195 112-82 112 82Z" fill="#cd876e"></path>
+            <path d="M315 197h136" fill="none"></path>
+            <rect x="339" y="206" width="88" height="25" rx="8" fill="#dce6f0"></rect>
+            <path d="M352 219h62" fill="none" stroke-width="3"></path>
+            <rect x="318" y="248" width="34" height="35" rx="4" fill="#dcecf0"></rect>
+            <rect x="414" y="248" width="34" height="35" rx="4" fill="#dcecf0"></rect>
+            <path d="M366 323v-66a17 17 0 0 1 34 0v66" fill="#9dacbb"></path>
+            <circle cx="392" cy="289" r="2" fill="#f8f2d9" stroke="none"></circle>
+
+            <path d="M530 306V238h99v72" fill="#f4e9cf"></path>
+            <path d="m516 242 64-48 64 48Z" fill="#d89477"></path>
+            <rect x="545" y="257" width="24" height="28" rx="3" fill="#dcecf0"></rect>
+            <rect x="590" y="257" width="24" height="28" rx="3" fill="#dcecf0"></rect>
+            <path d="M573 307v-34h23v34" fill="#9fb2c4"></path>
+          </g>
+          <g fill="#889bad" stroke="#71869a" stroke-width="4">
+            <path d="M68 318v-54" fill="none" stroke-linecap="round"></path>
+            <circle cx="68" cy="245" r="32"></circle>
+            <path d="M690 322v-59" fill="none" stroke-linecap="round"></path>
+            <circle cx="690" cy="245" r="35"></circle>
+          </g>
+          <g class="auth-art-birds" aria-hidden="true">
+            <g class="auth-art-bird" transform="translate(50 118)">
+              <path class="auth-art-wing auth-art-wing-left" d="M0 7q8-9 16 0"></path>
+              <path class="auth-art-wing auth-art-wing-right" d="M16 7q8-9 16 0"></path>
+            </g>
+            <g class="auth-art-bird" transform="translate(88 105) scale(.75)">
+              <path class="auth-art-wing auth-art-wing-left" d="M0 7q8-9 16 0"></path>
+              <path class="auth-art-wing auth-art-wing-right" d="M16 7q8-9 16 0"></path>
+            </g>
+            <g class="auth-art-bird" transform="translate(113 124) scale(.62)">
+              <path class="auth-art-wing auth-art-wing-left" d="M0 7q8-9 16 0"></path>
+              <path class="auth-art-wing auth-art-wing-right" d="M16 7q8-9 16 0"></path>
+            </g>
+          </g>
+          <path
+            d="M246 352h268"
+            fill="none"
+            stroke="#a9b8c6"
+            stroke-dasharray="9 13"
+            stroke-linecap="round"
+            stroke-width="5"
+          ></path>
+        </svg>
+        <div class="auth-card">
+          <div class="mobile-brand brand">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 32 32" focusable="false">
+                <path d="M4 13 16 5l12 8H4Z"></path>
+                <path d="M7 14h18M8 25h16M6 28h20"></path>
+                <path d="M10 15v9m6-9v9m6-9v9"></path>
+              </svg>
+            </span>
+            <span>Barangay<span class="brand-muted">Records</span></span>
+          </div>
+          <div class="auth-heading-row">
+            <div class="auth-heading">
+              <span class="eyebrow">WELCOME TO YOUR WORKSPACE</span>
+              <h2 id="authTitle">Good to have you back.</h2>
+              <p id="authSubtitle">
+                Sign in to manage your barangay resident records.
+              </p>
+            </div>
+            <span class="auth-heading-mark" aria-hidden="true">
+              <svg viewBox="0 0 32 32" focusable="false">
+                <path d="M4 13 16 5l12 8H4Z"></path>
+                <path d="M7 14h18M8 25h16M6 28h20"></path>
+                <path d="M10 15v9m6-9v9m6-9v9"></path>
+              </svg>
+            </span>
+          </div>
+          <div class="auth-tabs" role="tablist" aria-label="Account options">
+            <button
+              class="auth-tab active"
+              id="loginTab"
+              type="button"
+              role="tab"
+              aria-selected="true"
+            >
+              Sign in
+            </button>
+            <button
+              class="auth-tab"
+              id="registerTab"
+              type="button"
+              role="tab"
+              aria-selected="false"
+            >
+              Create account
+            </button>
+          </div>
+          <form id="authForm" novalidate>
+            <div id="registerFields" class="hidden">
+              <div class="registration-progress">
+                <div class="registration-progress-copy" aria-live="polite">
+                  <span id="registrationStepCount">Step 1 of 3</span>
+                  <strong id="registrationStepName">Personal details</strong>
+                </div>
+                <div
+                  id="registrationProgressTrack"
+                  class="registration-progress-track"
+                  role="progressbar"
+                  aria-label="Registration progress"
+                  aria-valuemin="1"
+                  aria-valuemax="3"
+                  aria-valuenow="1"
+                >
+                  <span id="registrationProgressFill"></span>
+                </div>
+              </div>
+              <section
+                id="registrationStep1"
+                class="registration-step"
+                aria-labelledby="registrationPersonalTitle"
+              >
+                <h3 id="registrationPersonalTitle" tabindex="-1">Personal details</h3>
+                <div class="form-grid auth-register-grid">
+                <div class="form-field">
+                  <label for="username">Username <span>*</span></label>
+                  <div class="auth-input-wrap auth-input-plain">
+                    <svg class="auth-input-icon" viewBox="0 0 24 24" aria-hidden="true">
+                      <circle cx="12" cy="8" r="3.5"></circle>
+                      <path d="M5 20a7 7 0 0 1 14 0"></path>
+                    </svg>
+                    <input id="username" name="username" minlength="6" maxlength="20" pattern="[A-Za-z0-9_.-]+"
+                      placeholder="6-20 characters" autocomplete="username" />
+                  </div>
+                </div>
+                <div class="form-field">
+                  <label for="firstName">First name <span>*</span></label>
+                  <div class="auth-input-wrap auth-input-plain">
+                    <svg class="auth-input-icon" viewBox="0 0 24 24" aria-hidden="true">
+                      <circle cx="12" cy="8" r="3.5"></circle>
+                      <path d="M5 20a7 7 0 0 1 14 0"></path>
+                    </svg>
+                    <input id="firstName" name="firstName" maxlength="50" placeholder="First name" autocomplete="given-name" autocapitalize="words" />
+                  </div>
+                </div>
+                <div class="form-field">
+                  <label for="middleName">Middle name</label>
+                  <div class="auth-input-wrap auth-input-plain">
+                    <svg class="auth-input-icon" viewBox="0 0 24 24" aria-hidden="true">
+                      <circle cx="12" cy="8" r="3.5"></circle>
+                      <path d="M5 20a7 7 0 0 1 14 0"></path>
+                    </svg>
+                    <input id="middleName" name="middleName" maxlength="50" placeholder="Middle name (optional)" autocomplete="additional-name" autocapitalize="words" />
+                  </div>
+                </div>
+                <div class="form-field">
+                  <label for="lastName">Family name <span>*</span></label>
+                  <div class="auth-input-wrap auth-input-plain">
+                    <svg class="auth-input-icon" viewBox="0 0 24 24" aria-hidden="true">
+                      <rect x="3" y="5" width="18" height="14" rx="3"></rect>
+                      <circle cx="9" cy="11" r="2"></circle>
+                      <path d="M5.5 16a3.5 3.5 0 0 1 7 0m3-4h3m-3 3h3"></path>
+                    </svg>
+                    <input id="lastName" name="lastName" maxlength="50" placeholder="Last name" autocomplete="family-name" autocapitalize="words" />
+                  </div>
+                </div>
+                <div class="form-field">
+                  <label for="nameExtension">Name extension</label>
+                  <div class="auth-input-wrap auth-input-plain">
+                    <svg class="auth-input-icon" viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M5 5h14v14H5z"></path>
+                      <path d="M8 9h8m-8 3h8m-8 3h5"></path>
+                    </svg>
+                    <input id="nameExtension" name="nameExtension" maxlength="20" placeholder="Jr., Sr., III (optional)" autocomplete="honorific-suffix" />
+                  </div>
+                </div>
+                <div class="form-field">
+                  <label for="registrationBirthDate">Birthdate <span>*</span></label>
+                  <div class="auth-input-wrap auth-input-plain">
+                    <svg class="auth-input-icon" viewBox="0 0 24 24" aria-hidden="true">
+                      <rect x="3.5" y="5" width="17" height="16" rx="2.5"></rect>
+                      <path d="M7.5 3v4m9-4v4M4 9.5h16M8 13h.01m4 0h.01m4 0h.01M8 17h.01m4 0h.01"></path>
+                    </svg>
+                    <input id="registrationBirthDate" name="birthDate" type="date" autocomplete="bday" />
+                  </div>
+                </div>
+                <div class="form-field">
+                  <label for="age">Age <span>*</span></label>
+                  <div class="auth-input-wrap auth-input-plain">
+                    <svg class="auth-input-icon" viewBox="0 0 24 24" aria-hidden="true">
+                      <circle cx="12" cy="12" r="9"></circle>
+                      <path d="M12 7v5l3 2"></path>
+                    </svg>
+                    <input id="age" name="age" type="text" placeholder="Calculated from birthdate" readonly aria-required="true" />
+                  </div>
+                  <small class="age-hint">Calculated automatically from birthdate.</small>
+                </div>
+                </div>
+              </section>
+              <section
+                id="registrationStep2"
+                class="registration-step hidden"
+                aria-labelledby="registrationAddressTitle"
+              >
+                <div class="registration-address">
+                  <h3 id="registrationAddressTitle" tabindex="-1">Residential address <span>*</span></h3>
+                <div class="form-grid auth-register-grid address-fields">
+                  <div class="form-field">
+                    <label for="purokStreet">Purok / Street <span>*</span></label>
+                    <div class="auth-input-wrap auth-input-plain">
+                      <input id="purokStreet" name="purokStreet" maxlength="50" placeholder="Purok / Street" autocomplete="address-line1" />
+                    </div>
+                  </div>
+                  <div class="form-field">
+                    <label for="registrationBarangay">Barangay <span>*</span></label>
+                    <div class="auth-input-wrap auth-input-plain">
+                      <input id="registrationBarangay" name="registrationBarangay" maxlength="50" placeholder="Barangay" />
+                    </div>
+                  </div>
+                  <div class="form-field">
+                    <label for="cityMunicipality">Municipality / City <span>*</span></label>
+                    <div class="auth-input-wrap auth-input-plain">
+                      <input id="cityMunicipality" name="cityMunicipality" maxlength="50" placeholder="Municipality / City" autocomplete="address-level2" />
+                    </div>
+                  </div>
+                  <div class="form-field">
+                    <label for="province">Province <span>*</span></label>
+                    <div class="auth-input-wrap auth-input-plain">
+                      <input id="province" name="province" maxlength="50" placeholder="Province" autocomplete="address-level1" />
+                    </div>
+                  </div>
+                  <div class="form-field">
+                    <label for="country">Country <span>*</span></label>
+                    <div class="auth-input-wrap auth-input-plain">
+                      <input id="country" name="country" maxlength="50" placeholder="Country" autocomplete="country-name" />
+                    </div>
+                  </div>
+                  <div class="form-field">
+                    <label for="zipCode">ZIP Code <span>*</span></label>
+                    <div class="auth-input-wrap auth-input-plain">
+                      <input id="zipCode" name="zipCode" maxlength="4" inputmode="numeric" placeholder="4 digits" autocomplete="postal-code" />
+                    </div>
+                  </div>
+                  </div>
+                </div>
+              </section>
+              <section
+                id="registrationStep3"
+                class="registration-step hidden"
+                aria-labelledby="registrationSecurityTitle"
+              >
+                <h3 id="registrationSecurityTitle" tabindex="-1">Account and security</h3>
+                <p class="registration-step-intro">
+                  Set up your sign-in details and account recovery options.
+                </p>
+              </section>
+            </div>
+            <div id="credentialFields">
+              <label class="field-label" for="email">Email or username</label>
+              <div class="auth-input-wrap auth-input-plain">
+                <svg
+                  class="auth-input-icon"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                >
+                  <circle cx="12" cy="8" r="3.5"></circle>
+                  <path d="M5 20a7 7 0 0 1 14 0"></path>
+                </svg>
+                <input
+                  id="email"
+                  name="email"
+                  type="text"
+                  autocomplete="username"
+                  placeholder="you@gmail.com or username"
+                  required
+                  maxlength="254"
+                />
+              </div>
+              <label class="field-label" for="password">Password</label>
+              <div class="auth-input-wrap auth-input-password">
+                <svg
+                  class="auth-input-icon"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                >
+                  <rect x="4" y="10" width="16" height="11" rx="3"></rect>
+                  <path d="M8 10V7a4 4 0 0 1 8 0v3m-4 5v2"></path>
+                </svg>
+                <input
+                  id="password"
+                  name="password"
+                  type="password"
+                  autocomplete="current-password"
+                  placeholder="At least 8 characters"
+                  required
+                  minlength="8"
+                  maxlength="128"
+                />
+                <button class="password-toggle" type="button" data-password-toggle="password" aria-label="Show password" aria-pressed="false" title="Show password">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M2.5 12s3.5-5 9.5-5 9.5 5 9.5 5-3.5 5-9.5 5-9.5-5-9.5-5Z"></path>
+                    <circle cx="12" cy="12" r="2.5"></circle>
+                    <path class="password-eye-slash" d="m4 4 16 16"></path>
+                  </svg>
+                </button>
+              </div>
+              <div id="passwordStrength" class="password-strength hidden">
+                <div class="password-strength-heading">
+                  <span>Password strength</span>
+                  <strong id="passwordStrengthLabel" aria-live="polite">Weak</strong>
+                </div>
+                <div
+                  id="passwordStrengthMeter"
+                  class="password-strength-meter"
+                  role="progressbar"
+                  aria-label="Password strength"
+                  aria-valuemin="0"
+                  aria-valuemax="4"
+                  aria-valuenow="0"
+                  aria-valuetext="Weak"
+                >
+                  <span></span>
+                </div>
+                <ul class="password-rules">
+                  <li data-password-rule="length">At least 8 characters</li>
+                  <li data-password-rule="capital">Starts with a capital letter</li>
+                  <li data-password-rule="number">Includes a number</li>
+                  <li data-password-rule="special">Includes a special character</li>
+                </ul>
+              </div>
+              <div id="confirmPasswordWrap" class="hidden">
+                <label class="field-label" for="confirmPassword"
+                  >Confirm password</label
+                >
+                <div class="auth-input-wrap auth-input-password">
+                  <svg
+                    class="auth-input-icon"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                  >
+                    <rect x="4" y="10" width="16" height="11" rx="3"></rect>
+                    <path d="M8 10V7a4 4 0 0 1 8 0v3m-4 5v2"></path>
+                  </svg>
+                  <input
+                    id="confirmPassword"
+                    name="confirmPassword"
+                    type="password"
+                    autocomplete="new-password"
+                    placeholder="Enter your password again"
+                    minlength="8"
+                    maxlength="128"
+                  />
+                  <button class="password-toggle" type="button" data-password-toggle="confirmPassword" aria-label="Show password" aria-pressed="false" title="Show password">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M2.5 12s3.5-5 9.5-5 9.5 5 9.5 5-3.5 5-9.5 5-9.5-5-9.5-5Z"></path>
+                      <circle cx="12" cy="12" r="2.5"></circle>
+                      <path class="password-eye-slash" d="m4 4 16 16"></path>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+              <button id="forgotPasswordButton" class="forgot-link" type="button">Forgot Password?</button>
+            </div>
+            <div id="registerSecurityFields" class="hidden">
+              <div id="securityQuestions" class="security-questions">
+                <p class="field-label">Authentication questions <span>*</span></p>
+                <p class="security-questions-help">
+                  Each question can only be used once. Used questions are marked “Already selected.”
+                </p>
+              </div>
+              <label id="privacyConsentWrap" class="consent-box privacy-consent-box" for="privacyConsent">
+                <span class="consent-checkbox">
+                  <input id="privacyConsent" name="privacyConsent" type="checkbox" aria-label="Privacy consent" />
+                  <span class="consent-checkmark" aria-hidden="true"></span>
+                </span>
+                <span class="consent-copy">
+                  <strong>Privacy consent <span>*</span></strong>
+                  <small>I consent to the collection and use of my personal information to create and manage my Barangay Records account.</small>
+                </span>
+                <svg class="consent-badge" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 2.8 19 5.6v5.5c0 4.7-2.9 8.1-7 10.1-4.1-2-7-5.4-7-10.1V5.6l7-2.8Z"></path>
+                  <path d="m9 12 2 2 4-4"></path>
+                </svg>
+              </label>
+            </div>
+            <div id="registrationControls" class="registration-controls hidden">
+              <button id="registrationPrevious" class="button button-secondary" type="button">← Back</button>
+              <button id="registrationNext" class="button button-primary" type="button">Next →</button>
+            </div>
+            <button
+              class="button button-primary auth-submit"
+              id="authSubmit"
+              type="submit"
+            >
+              <span class="auth-submit-label">Sign in</span>
+              <span class="auth-submit-arrow" aria-hidden="true">→</span>
+            </button>
+            <div id="recaptchaWrap" class="recaptcha-wrap">
+              <div
+                id="recaptcha"
+                class="g-recaptcha"
+                data-sitekey="6LeTVjIuAAAAAPFlZQ2SjULRv5wCYhxZhQsGwB5z"
+                data-callback="recaptchaSolved"
+                data-expired-callback="recaptchaExpired"
+                data-error-callback="recaptchaFailed"
+                tabindex="-1"
+                aria-label="Google reCAPTCHA verification"
+              ></div>
+              <p id="recaptchaError" class="field-error hidden" role="alert" aria-live="assertive"></p>
+            </div>
+            <p
+              id="authMessage"
+              class="form-message"
+              role="status"
+              aria-live="polite"
+            ></p>
+          </form>
+          <p class="privacy-note">
+            <span aria-hidden="true">▣</span> Resident information is private.
+            Only share access with authorized staff.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <div
+      id="authLoadingOverlay"
+      class="auth-loading-overlay hidden"
+      role="status"
+      aria-live="polite"
+      aria-atomic="true"
+    >
+      <div class="auth-loading-content">
+        <span class="auth-loading-logo" aria-hidden="true">
+          <svg viewBox="0 0 32 32" focusable="false">
+            <path d="M4 13 16 5l12 8H4Z"></path>
+            <path d="M7 14h18M8 25h16M6 28h20"></path>
+            <path d="M10 15v9m6-9v9m6-9v9"></path>
+          </svg>
+        </span>
+        <p id="authLoadingTitle" class="auth-loading-title">Logging you in...</p>
+        <p id="authLoadingDescription" class="auth-loading-description">
+          Please wait while we securely verify your account.
+        </p>
+      </div>
+    </div>
+
+    <main id="appView" class="app-shell hidden">
+      <aside class="sidebar">
+        <a
+          class="brand sidebar-brand"
+          href="/"
+          aria-label="Barangay Records home"
+        >
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" focusable="false">
+              <path d="M4 13 16 5l12 8H4Z"></path>
+              <path d="M7 14h18M8 25h16M6 28h20"></path>
+              <path d="M10 15v9m6-9v9m6-9v9"></path>
+            </svg>
+          </span>
+          <span>Barangay<span class="brand-muted">Records</span></span>
+        </a>
+        <div class="sidebar-label">WORKSPACE</div>
+        <button
+          class="nav-link active"
+          id="residentsNavButton"
+          type="button"
+          aria-current="page"
+        >
+          <span class="nav-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" focusable="false">
+              <circle cx="7.7" cy="7.8" r="2.5"></circle>
+              <circle cx="16.5" cy="8.8" r="2.1"></circle>
+              <path d="M2.4 19v-1a5.3 5.3 0 0 1 10.6 0v1"></path>
+              <path d="M14.3 13.9a4.7 4.7 0 0 1 6.9 4.1v1h-4"></path>
+            </svg>
+          </span>
+          Resident registry
+        </button>
+        <button
+          class="nav-link profile-nav-link"
+          id="profileNavButton"
+          type="button"
+        >
+          <span class="nav-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" focusable="false">
+              <circle cx="12" cy="8" r="3"></circle>
+              <path d="M5 20v-1a7 7 0 0 1 14 0v1"></path>
+            </svg>
+          </span>
+          My profile
+        </button>
+        <div class="sidebar-bottom">
+          <div class="user-card">
+            <span class="avatar" id="userAvatar">U</span>
+            <span class="user-info"
+              ><strong id="userEmail">User</strong
+              ><small id="userRole">Authorized account</small></span
+            >
+          </div>
+          <button id="logoutButton" class="nav-link logout-link" type="button">
+            <span class="nav-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false">
+                <path d="M10 4H5.5A1.5 1.5 0 0 0 4 5.5v13A1.5 1.5 0 0 0 5.5 20H10"></path>
+                <path d="M14 8l4 4-4 4m4-4H9"></path>
+              </svg>
+            </span>
+            <span>Sign out</span>
+          </button>
+        </div>
+      </aside>
+      <section class="main-content">
+        <div class="dashboard-background-art" aria-hidden="true"></div>
+        <header class="topbar">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <span class="breadcrumb-workspace">
+              <svg viewBox="0 0 20 20" aria-hidden="true">
+                <rect x="3" y="3" width="5" height="5" rx="1"></rect>
+                <rect x="12" y="3" width="5" height="5" rx="1"></rect>
+                <rect x="3" y="12" width="5" height="5" rx="1"></rect>
+                <rect x="12" y="12" width="5" height="5" rx="1"></rect>
+              </svg>
+              Workspace
+            </span>
+            <span class="breadcrumb-separator" aria-hidden="true">/</span>
+            <strong id="pageBreadcrumb">Residents</strong>
+          </nav>
+          <div class="topbar-community" aria-hidden="true">
+            <svg class="topbar-community-art" viewBox="0 0 64 44" focusable="false">
+              <circle cx="45" cy="10" r="6"></circle>
+              <path d="M3 36c9-8 17-8 26 0s17 8 32 0"></path>
+              <path d="M10 31V19l9-7 9 7v12m-13 0v-7h8v7"></path>
+              <path d="M35 32V21l8-6 8 6v11m-12 0v-6h8v6"></path>
+            </svg>
+            <span class="topbar-community-copy">
+              <span>COMMUNITY</span>
+              <strong>Connected &amp; cared for</strong>
+            </span>
+            <span class="topbar-community-spark" aria-hidden="true">
+              <svg viewBox="0 0 32 32" focusable="false">
+                <path d="M4 13 16 5l12 8H4Z"></path>
+                <path d="M7 14h18M8 25h16M6 28h20"></path>
+                <path d="M10 15v9m6-9v9m6-9v9"></path>
+              </svg>
+            </span>
+          </div>
+        </header>
+        <div id="registryPage" class="page-content">
+          <section class="page-heading">
+            <div>
+              <h1>Resident registry</h1>
+              <p>
+                Manage resident details and the people to contact in an
+                emergency.
+              </p>
+            </div>
+            <button
+              class="button button-primary"
+              id="addResidentButton"
+              type="button"
+            >
+              <span aria-hidden="true">＋</span> Add resident
+            </button>
+          </section>
+          <section class="stats-grid" aria-label="Registry summary">
+            <article class="stat-card">
+              <div class="stat-label">
+                TOTAL RESIDENTS <span class="stat-icon">◎</span>
+              </div>
+              <div class="stat-value" id="residentCount">0</div>
+              <div class="stat-caption">Records in your registry</div>
+            </article>
+            <article class="stat-card">
+              <div class="stat-label">
+                WITH EMERGENCY CONTACT <span class="stat-icon">♡</span>
+              </div>
+              <div class="stat-value" id="contactCount">0</div>
+              <div class="stat-caption" id="contactRatio">0% of registered residents</div>
+              <div
+                id="contactProgressBar"
+                class="stat-progress"
+                role="progressbar"
+                aria-label="Residents with an emergency contact"
+                aria-valuemin="0"
+                aria-valuemax="100"
+                aria-valuenow="0"
+              >
+                <span id="contactProgress"></span>
+              </div>
+            </article>
+            <article class="stat-card">
+              <div class="stat-label">
+                RECENTLY ADDED <span class="stat-icon">✳</span>
+              </div>
+              <div class="stat-value" id="recentCount">0</div>
+              <div class="stat-caption">Added in the last 30 days</div>
+            </article>
+            <article class="stat-card">
+              <div class="stat-label">
+                NEEDS ATTENTION <span class="stat-icon">!</span>
+              </div>
+              <div class="stat-value" id="attentionCount">0</div>
+              <div class="stat-caption">Missing an emergency contact</div>
+            </article>
+          </section>
+          <section class="registry-card">
+            <div class="registry-toolbar">
+              <div>
+                <h2>
+                  All residents
+                  <span class="count-pill" id="tableCount">0</span>
+                </h2>
+                <p>Private records for your community</p>
+              </div>
+              <label class="search-box">
+                <span aria-hidden="true">⌕</span>
+                <input
+                  id="searchInput"
+                  type="search"
+                  placeholder="Search name or address..."
+                  aria-label="Search residents"
+                />
+                <kbd>/</kbd>
+              </label>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>RESIDENT</th>
+                    <th>ADDRESS / PUROK</th>
+                    <th>EMERGENCY CONTACT</th>
+                    <th>STATUS</th>
+                    <th>ACTIONS</th>
+                  </tr>
+                </thead>
+                <tbody id="residentRows"></tbody>
+              </table>
+            </div>
+            <div id="emptyState" class="empty-state">
+              <span class="empty-icon" aria-hidden="true">⌂</span>
+              <h3 id="emptyTitle">Your registry is ready</h3>
+              <p id="emptyDescription">
+                Add your first resident to start organizing community records.
+              </p>
+              <button
+                class="button button-secondary"
+                id="emptyAddButton"
+                type="button"
+              >
+                ＋ Add a resident
+              </button>
+            </div>
+            <div class="table-footer">
+              <span id="tableFooterText">Showing 0 residents</span
+              ><span>Resident information is confidential</span>
+            </div>
+          </section>
+          <footer class="page-footer">
+            Keep records accurate and access limited to authorized barangay
+            staff.
+          </footer>
+        </div>
+        <div id="profilePage" class="page-content profile-page hidden">
+          <section class="page-heading profile-page-heading">
+            <div>
+              <span class="eyebrow">ACCOUNT DETAILS</span>
+              <h1>My profile</h1>
+              <p>Review the information you provided when you registered.</p>
+            </div>
+            <button
+              class="button button-secondary"
+              id="backToResidentsButton"
+              type="button"
+            >
+              <span aria-hidden="true">←</span> Back to registry
+            </button>
+          </section>
+          <section class="profile-card" aria-labelledby="profileName">
+            <header class="profile-identity">
+              <span class="profile-avatar" id="profileAvatar" aria-hidden="true">U</span>
+              <div>
+                <span class="eyebrow">REGISTERED ACCOUNT</span>
+                <h2 id="profileName">Your profile</h2>
+                <p id="profileUsername">Username</p>
+              </div>
+            </header>
+            <div class="profile-divider"></div>
+            <h3 class="profile-section-title">Personal information</h3>
+            <dl class="profile-details">
+              <div class="profile-detail">
+                <dt>Email address</dt>
+                <dd id="profileEmail">Not provided</dd>
+              </div>
+              <div class="profile-detail">
+                <dt>Date of birth</dt>
+                <dd id="profileBirthDate">Not provided</dd>
+              </div>
+              <div class="profile-detail">
+                <dt>Age</dt>
+                <dd id="profileAge">Not provided</dd>
+              </div>
+              <div class="profile-detail profile-detail-wide">
+                <dt>Residential address</dt>
+                <dd id="profileAddress">Not provided</dd>
+              </div>
+            </dl>
+            <p class="profile-privacy">
+              <span aria-hidden="true">▣</span>
+              Passwords and security-question answers are never displayed here.
+            </p>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <div id="otpDialog" class="dialog-backdrop hidden" role="presentation">
+      <section class="dialog compact-dialog" role="dialog" aria-modal="true" aria-labelledby="otpTitle">
+        <div class="dialog-header">
+          <div class="otp-dialog-title-group">
+            <span class="otp-dialog-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false">
+                <path d="M12 3 19 6v5.5c0 4.3-2.8 7.5-7 9.5-4.2-2-7-5.2-7-9.5V6l7-3Z"></path>
+                <path d="m9 12 2 2 4-4"></path>
+              </svg>
+            </span>
+            <div class="dialog-title-copy">
+              <span class="eyebrow" id="otpEyebrow">EMAIL VERIFICATION</span>
+              <h2 id="otpTitle">Enter verification code</h2>
+            </div>
+          </div>
+          <button class="icon-button" id="closeOtpButton" type="button" aria-label="Close dialog">×</button>
+        </div>
+        <p id="otpDescription">A 6-digit code was sent to your email. It expires in 5 minutes.</p>
+        <label class="field-label" id="otpDigitsLabel" for="otpDigit1">6-digit OTP</label>
+        <div class="otp-digits" role="group" aria-labelledby="otpDigitsLabel" aria-describedby="otpDescription">
+          <input class="otp-digit" id="otpDigit1" type="text" inputmode="numeric" pattern="[0-9]" maxlength="1" autocomplete="one-time-code" aria-label="OTP digit 1 of 6" />
+          <input class="otp-digit" id="otpDigit2" type="text" inputmode="numeric" pattern="[0-9]" maxlength="1" autocomplete="off" aria-label="OTP digit 2 of 6" />
+          <input class="otp-digit" id="otpDigit3" type="text" inputmode="numeric" pattern="[0-9]" maxlength="1" autocomplete="off" aria-label="OTP digit 3 of 6" />
+          <input class="otp-digit" id="otpDigit4" type="text" inputmode="numeric" pattern="[0-9]" maxlength="1" autocomplete="off" aria-label="OTP digit 4 of 6" />
+          <input class="otp-digit" id="otpDigit5" type="text" inputmode="numeric" pattern="[0-9]" maxlength="1" autocomplete="off" aria-label="OTP digit 5 of 6" />
+          <input class="otp-digit" id="otpDigit6" type="text" inputmode="numeric" pattern="[0-9]" maxlength="1" autocomplete="off" aria-label="OTP digit 6 of 6" />
+        </div>
+        <input id="otpCode" class="hidden" name="otpCode" type="hidden" />
+        <p id="otpMessage" class="form-message" role="status"></p>
+        <div class="dialog-actions">
+          <button class="button button-secondary" id="cancelOtpButton" type="button">Cancel</button>
+          <button class="button button-primary" id="verifyOtpButton" type="button">Verify</button>
+        </div>
+      </section>
+    </div>
+
+    <div
+      id="registrationSuccessDialog"
+      class="dialog-backdrop registration-success-backdrop hidden"
+      role="presentation"
+    >
+      <section
+        class="registration-success-card"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="registrationSuccessTitle"
+        aria-describedby="registrationSuccessMessage"
+      >
+        <button
+          id="closeRegistrationSuccess"
+          class="icon-button registration-success-close"
+          type="button"
+          aria-label="Close registration success message"
+        >
+          ×
+        </button>
+        <span class="registration-success-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" focusable="false">
+            <path d="m5 12.5 4.5 4.5L19 7"></path>
+          </svg>
+        </span>
+        <span class="eyebrow">ACCOUNT VERIFIED</span>
+        <h2 id="registrationSuccessTitle">Registration successful!</h2>
+        <p id="registrationSuccessMessage">
+          Your Barangay Records account is ready. Continue to sign in and access your workspace.
+        </p>
+        <button
+          id="continueToSignIn"
+          class="button button-primary registration-success-continue"
+          type="button"
+        >
+          Continue to sign in
+        </button>
+      </section>
+    </div>
+
+    <div id="forgotDialog" class="dialog-backdrop hidden" role="presentation">
+      <section class="dialog compact-dialog recovery-dialog" role="dialog" aria-modal="true" aria-labelledby="forgotTitle">
+        <div class="dialog-header">
+          <div class="recovery-title-group">
+            <span class="recovery-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false">
+                <path d="M12 2.8 19 5.6v5.5c0 4.7-2.9 8.1-7 10.1-4.1-2-7-5.4-7-10.1V5.6l7-2.8Z"></path>
+                <rect x="8.5" y="10.5" width="7" height="5.5" rx="1.2"></rect>
+                <path d="M10 10.5V9a2 2 0 0 1 4 0v1.5"></path>
+              </svg>
+            </span>
+            <div class="dialog-title-copy">
+              <span class="eyebrow">ACCOUNT RECOVERY</span>
+              <h2 id="forgotTitle">Reset your password</h2>
+            </div>
+          </div>
+          <button class="icon-button" id="closeForgotButton" type="button" aria-label="Close dialog">×</button>
+        </div>
+        <p id="forgotDescription" class="recovery-description" aria-live="polite">Confirm your email first. We'll send a one-time code before asking your security questions.</p>
+        <div class="reset-progress" aria-label="Password reset steps">
+          <span class="reset-progress-step active" data-reset-step="email">Email</span>
+          <span class="reset-progress-step" data-reset-step="otp">Code</span>
+          <span class="reset-progress-step" data-reset-step="questions">Questions</span>
+          <span class="reset-progress-step" data-reset-step="password">Password</span>
+        </div>
+        <div id="forgotEmailStep" class="recovery-step-panel">
+          <label class="field-label" for="forgotEmail">Email address</label>
+          <div class="recovery-email-wrap">
+            <svg class="auth-input-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="3" y="5" width="18" height="14" rx="2.5"></rect>
+              <path d="m4 7 8 6 8-6"></path>
+            </svg>
+            <input id="forgotEmail" type="email" maxlength="254" autocomplete="email" required />
+          </div>
+          <p class="recovery-hint">We'll send a secure code to the email address linked to your account.</p>
+        </div>
+        <div id="forgotQuestionsStep" class="recovery-step-panel hidden">
+          <div class="recovery-callout">Answer the three questions you selected when you created your account.</div>
+          <div id="forgotQuestions" class="reset-question-list"></div>
+        </div>
+        <div id="forgotPasswordStep" class="recovery-step-panel hidden">
+          <label class="field-label" for="forgotNewPassword">New password</label>
+          <div class="reset-password-wrap">
+            <input id="forgotNewPassword" type="password" minlength="8" maxlength="128" autocomplete="new-password" required />
+            <button class="password-toggle" type="button" data-password-toggle="forgotNewPassword" aria-label="Show password" aria-pressed="false" title="Show password">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M2.5 12s3.5-5 9.5-5 9.5 5 9.5 5-3.5 5-9.5 5-9.5-5-9.5-5Z"></path>
+                <circle cx="12" cy="12" r="2.5"></circle>
+                <path class="password-eye-slash" d="m4 4 16 16"></path>
+              </svg>
+            </button>
+          </div>
+          <div id="forgotPasswordStrength" class="password-strength">
+            <div class="password-strength-heading">
+              <span>Password strength</span>
+              <strong id="forgotPasswordStrengthLabel" aria-live="polite">Weak</strong>
+            </div>
+            <div
+              id="forgotPasswordStrengthMeter"
+              class="password-strength-meter"
+              role="progressbar"
+              aria-label="Password strength"
+              aria-valuemin="0"
+              aria-valuemax="4"
+              aria-valuenow="0"
+              aria-valuetext="Weak"
+            >
+              <span></span>
+            </div>
+            <ul class="password-rules">
+              <li data-password-rule="length">At least 8 characters</li>
+              <li data-password-rule="capital">Starts with a capital letter</li>
+              <li data-password-rule="number">Includes a number</li>
+              <li data-password-rule="special">Includes a special character</li>
+            </ul>
+          </div>
+          <label class="field-label" for="forgotConfirmPassword">Re-enter new password</label>
+          <div class="reset-password-wrap">
+            <input id="forgotConfirmPassword" type="password" minlength="8" maxlength="128" autocomplete="new-password" required />
+            <button class="password-toggle" type="button" data-password-toggle="forgotConfirmPassword" aria-label="Show password" aria-pressed="false" title="Show password">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M2.5 12s3.5-5 9.5-5 9.5 5 9.5 5-3.5 5-9.5 5-9.5-5-9.5-5Z"></path>
+                <circle cx="12" cy="12" r="2.5"></circle>
+                <path class="password-eye-slash" d="m4 4 16 16"></path>
+              </svg>
+            </button>
+          </div>
+          <p class="recovery-hint">Use at least 8 characters, start with a capital letter, and include a number and a special character.</p>
+        </div>
+        <p id="forgotMessage" class="form-message" role="status"></p>
+        <div class="dialog-actions">
+          <button class="button button-secondary" id="cancelForgotButton" type="button">Cancel</button>
+          <button class="button button-primary" id="sendResetOtpButton" type="button">Send code</button>
+          <button class="button button-primary hidden" id="verifyForgotAnswersButton" type="button">Continue</button>
+          <button class="button button-primary hidden" id="saveForgotPasswordButton" type="button">Reset password</button>
+        </div>
+      </section>
+    </div>
+
+    <div id="residentDialog" class="dialog-backdrop hidden" role="presentation">
+      <section
+        class="dialog resident-dialog"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="dialogTitle"
+      >
+        <div class="dialog-header">
+          <div class="dialog-title-group">
+            <span class="dialog-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false">
+                <path d="M12 5v14M5 12h14"></path>
+              </svg>
+            </span>
+            <div class="dialog-title-copy">
+              <span class="eyebrow">RESIDENT PROFILE</span>
+              <h2 id="dialogTitle">Add resident</h2>
+            </div>
+          </div>
+          <button
+            class="icon-button"
+            id="closeDialogButton"
+            type="button"
+            aria-label="Close dialog"
+          >
+            ×
+          </button>
+        </div>
+        <div class="resident-progress">
+          <div class="resident-progress-copy" aria-live="polite">
+            <span id="residentStepCount">Step 1 of 2</span>
+            <strong id="residentStepName">Resident information</strong>
+          </div>
+          <div
+            id="residentProgressTrack"
+            class="resident-progress-track"
+            role="progressbar"
+            aria-label="Resident form progress"
+            aria-valuemin="1"
+            aria-valuemax="2"
+            aria-valuenow="1"
+          >
+            <span id="residentProgressFill"></span>
+          </div>
+        </div>
+        <form id="residentForm" novalidate>
+          <input id="residentId" type="hidden" />
+          <section
+            id="residentStep1"
+            class="form-section resident-form-step"
+            data-resident-step="1"
+            aria-labelledby="residentInfoTitle"
+          >
+            <div class="form-section-heading">
+              <span class="section-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false">
+                  <circle cx="12" cy="8" r="3.5"></circle>
+                  <path d="M5 20a7 7 0 0 1 14 0"></path>
+                </svg>
+              </span>
+              <div>
+                <h3 id="residentInfoTitle" tabindex="-1">Resident information</h3>
+                <p>Personal, contact, and household details for this resident.</p>
+              </div>
+            </div>
+            <div class="form-grid">
+              <div class="form-field span-two">
+                <label for="fullName">Full name <span>*</span></label>
+                <div class="auth-input-wrap auth-input-plain resident-input-wrap">
+                  <svg class="auth-input-icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="12" cy="8" r="3.5"></circle>
+                    <path d="M5 20a7 7 0 0 1 14 0"></path>
+                  </svg>
+                  <input id="fullName" name="fullName" maxlength="120" placeholder="e.g. Maria Santos" />
+                </div>
+              </div>
+              <div class="form-field">
+                <label for="birthDate">Date of birth</label>
+                <div class="auth-input-wrap auth-input-plain resident-input-wrap">
+                  <svg class="auth-input-icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="3.5" y="5" width="17" height="16" rx="2.5"></rect>
+                    <path d="M7.5 3v4m9-4v4M4 9.5h16M8 13h.01m4 0h.01m4 0h.01M8 17h.01m4 0h.01"></path>
+                  </svg>
+                  <input id="birthDate" name="birthDate" type="date" autocomplete="bday" />
+                </div>
+              </div>
+              <div class="form-field">
+                <label for="residentAge">Age</label>
+                <div class="auth-input-wrap auth-input-plain resident-input-wrap">
+                  <svg class="auth-input-icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="12" cy="12" r="9"></circle>
+                    <path d="M12 7v5l3 2"></path>
+                  </svg>
+                  <input id="residentAge" name="residentAge" type="text" placeholder="Calculated from date of birth" readonly />
+                </div>
+                <small class="resident-field-hint">Calculated automatically.</small>
+              </div>
+              <div class="form-field">
+                <label for="gender">Gender</label>
+                <div class="auth-input-wrap auth-input-plain resident-input-wrap">
+                  <svg class="auth-input-icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="12" cy="8" r="3.5"></circle>
+                    <path d="M5 20a7 7 0 0 1 14 0"></path>
+                  </svg>
+                  <select id="gender" name="gender">
+                    <option value="">Select if provided</option>
+                    <option value="Female">Female</option>
+                    <option value="Male">Male</option>
+                    <option value="Other">Other</option>
+                    <option value="Prefer not to say">Prefer not to say</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-field">
+                <label for="civilStatus">Civil status</label>
+                <div class="auth-input-wrap auth-input-plain resident-input-wrap">
+                  <svg class="auth-input-icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="3" y="5" width="18" height="14" rx="2.5"></rect>
+                    <path d="M7 9h10M7 13h4m-4 3h7"></path>
+                  </svg>
+                  <select id="civilStatus" name="civilStatus">
+                    <option value="">Select if provided</option>
+                    <option value="Single">Single</option>
+                    <option value="Married">Married</option>
+                    <option value="Widowed">Widowed</option>
+                    <option value="Separated">Separated</option>
+                    <option value="Divorced">Divorced</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-field">
+                <label for="occupation">Occupation</label>
+                <div class="auth-input-wrap auth-input-plain resident-input-wrap">
+                  <svg class="auth-input-icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="3" y="7" width="18" height="13" rx="2"></rect>
+                    <path d="M8 7V4h8v3m-13 5h18m-11 0v2h4v-2"></path>
+                  </svg>
+                  <input id="occupation" name="occupation" maxlength="100" placeholder="Occupation (optional)" />
+                </div>
+              </div>
+              <div class="form-field">
+                <label for="residentEmail">Email address</label>
+                <div class="auth-input-wrap auth-input-plain resident-input-wrap">
+                  <svg class="auth-input-icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="3" y="5" width="18" height="14" rx="2.5"></rect>
+                    <path d="m4 7 8 6 8-6"></path>
+                  </svg>
+                  <input id="residentEmail" name="residentEmail" type="email" maxlength="254" autocomplete="email" placeholder="name@example.com" />
+                </div>
+              </div>
+              <div class="form-field">
+                <label for="phone">Phone number</label>
+                <div class="auth-input-wrap auth-input-plain resident-input-wrap">
+                  <svg class="auth-input-icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M6.5 3.5h3l1.5 4-2 1.5a15 15 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A16.3 16.3 0 0 1 4.5 5.7a2 2 0 0 1 2-2.2Z"></path>
+                  </svg>
+                  <input id="phone" name="phone" type="tel" inputmode="numeric" maxlength="15" pattern="[0-9]{7,15}" placeholder="e.g. 09171234567" />
+                </div>
+              </div>
+              <div class="form-field span-three">
+                <label for="address">Complete address <span>*</span></label>
+                <div class="auth-input-wrap auth-input-plain resident-input-wrap">
+                  <svg class="auth-input-icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"></path>
+                    <circle cx="12" cy="10" r="2.3"></circle>
+                  </svg>
+                  <input id="address" name="address" maxlength="240" placeholder="House no., street, purok / sitio" />
+                </div>
+              </div>
+            </div>
+          </section>
+          <section
+            id="residentStep2"
+            class="form-section emergency-form-section resident-form-step hidden"
+            data-resident-step="2"
+            aria-labelledby="emergencyInfoTitle"
+          >
+            <div class="form-section-heading">
+              <span class="section-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false">
+                  <path d="M12 21s-8-4.7-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6.3-8 11-8 11Z"></path>
+                  <path d="M8.5 12h2l1.2-2.3 1.5 4.6 1.1-2.3h1.2"></path>
+                </svg>
+              </span>
+              <div>
+                <h3 id="emergencyInfoTitle" tabindex="-1">Emergency contact</h3>
+                <p>Optional. Add a name, relationship, and phone; email and address are extra details.</p>
+              </div>
+            </div>
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="emergencyName">Contact name</label>
+                <div class="auth-input-wrap auth-input-plain resident-input-wrap">
+                  <svg class="auth-input-icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="12" cy="8" r="3.5"></circle>
+                    <path d="M5 20a7 7 0 0 1 14 0"></path>
+                  </svg>
+                  <input id="emergencyName" name="emergencyName" maxlength="120" placeholder="Contact person" />
+                </div>
+              </div>
+              <div class="form-field">
+                <label for="emergencyRelationship">Relationship</label>
+                <div class="auth-input-wrap auth-input-plain resident-input-wrap">
+                  <svg class="auth-input-icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="9" cy="8" r="3"></circle>
+                    <circle cx="17" cy="9" r="2.5"></circle>
+                    <path d="M3.5 19a5.5 5.5 0 0 1 11 0m1-4a4 4 0 0 1 5 4"></path>
+                  </svg>
+                  <input id="emergencyRelationship" name="emergencyRelationship" maxlength="60" placeholder="e.g. Spouse" />
+                </div>
+              </div>
+              <div class="form-field">
+                <label for="emergencyPhone">Contact phone</label>
+                <div class="auth-input-wrap auth-input-plain resident-input-wrap">
+                  <svg class="auth-input-icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M6.5 3.5h3l1.5 4-2 1.5a15 15 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A16.3 16.3 0 0 1 4.5 5.7a2 2 0 0 1 2-2.2Z"></path>
+                  </svg>
+                  <input id="emergencyPhone" name="emergencyPhone" type="tel" inputmode="numeric" maxlength="15" pattern="[0-9]{7,15}" placeholder="e.g. 09171234567" />
+                </div>
+              </div>
+              <div class="form-field">
+                <label for="emergencyEmail">Contact email</label>
+                <div class="auth-input-wrap auth-input-plain resident-input-wrap">
+                  <svg class="auth-input-icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="3" y="5" width="18" height="14" rx="2.5"></rect>
+                    <path d="m4 7 8 6 8-6"></path>
+                  </svg>
+                  <input id="emergencyEmail" name="emergencyEmail" type="email" maxlength="254" autocomplete="off" placeholder="name@example.com" />
+                </div>
+              </div>
+              <div class="form-field">
+                <label for="emergencyAddress">Contact address</label>
+                <div class="auth-input-wrap auth-input-plain resident-input-wrap">
+                  <svg class="auth-input-icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"></path>
+                    <circle cx="12" cy="10" r="2.3"></circle>
+                  </svg>
+                  <input id="emergencyAddress" name="emergencyAddress" maxlength="240" autocomplete="off" placeholder="Optional address" />
+                </div>
+              </div>
+              <div class="form-field span-three">
+                <label for="notes">Additional notes</label>
+                <div class="auth-input-wrap auth-input-plain resident-input-wrap">
+                  <svg class="auth-input-icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M6 3.5h8l4 4V20a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V4.5a1 1 0 0 1 1-1Z"></path>
+                    <path d="M14 4v4h4m-9 4h6m-6 4h6"></path>
+                  </svg>
+                  <textarea id="notes" name="notes" rows="3" maxlength="1000" placeholder="Optional information relevant to resident services"></textarea>
+                </div>
+              </div>
+            </div>
+          </section>
+          <div class="resident-step-controls">
+            <button id="residentPrevious" class="button button-secondary hidden" type="button">← Back</button>
+            <button id="residentNext" class="button button-primary" type="button">Emergency contact →</button>
+          </div>
+          <p
+            id="residentMessage"
+            class="form-message"
+            role="status"
+            aria-live="polite"
+          ></p>
+          <div class="dialog-actions">
+            <button
+              class="button button-secondary"
+              id="cancelDialogButton"
+              type="button"
+            >
+              Cancel</button
+            ><button
+              class="button button-primary"
+              id="saveResidentButton"
+              type="submit"
+            >
+              Save resident
+            </button>
+          </div>
+        </form>
+      </section>
+    </div>
+    <div
+      id="confirmationDialog"
+      class="dialog-backdrop confirmation-backdrop hidden"
+      role="presentation"
+    >
+      <section
+        class="confirmation-card"
+        role="alertdialog"
+        aria-modal="true"
+        aria-labelledby="confirmationTitle"
+        aria-describedby="confirmationMessage"
+      >
+        <span class="confirmation-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" focusable="false">
+            <path d="M12 3 22 20H2L12 3Z"></path>
+            <path d="M12 9v5m0 3h.01"></path>
+          </svg>
+        </span>
+        <h2 id="confirmationTitle">Are you sure?</h2>
+        <p id="confirmationMessage"></p>
+        <div class="confirmation-actions">
+          <button
+            class="confirmation-button confirmation-cancel"
+            id="confirmationCancel"
+            type="button"
+          >
+            No, stay
+          </button>
+          <button
+            class="confirmation-button confirmation-accept"
+            id="confirmationAccept"
+            type="button"
+          >
+            Yes, continue
+          </button>
+        </div>
+      </section>
+    </div>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+  </body>
+</html>
