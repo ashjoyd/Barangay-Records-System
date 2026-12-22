@@ -32,7 +32,7 @@ from mysql.connector import IntegrityError as MySQLIntegrityError
 load_dotenv(Path(__file__).resolve().parent / ".env")
 
 ROOT = Path(__file__).resolve().parent.parent
-FRONTEND = ROOT / "FRONTEND"
+FRONTEND = ROOT / "FRONTEND"     #Settings
 SESSION_COOKIE = "barangay_session"
 IDLE_SESSION_SECONDS = 10
 MAX_REQUEST_SIZE = 64 * 1024
